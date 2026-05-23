@@ -3,7 +3,7 @@ from connection import db
 from orders import Order
 
 app = Flask(__name__)
-app.config['SQLALCHEMY_DATABASE_URI'] = r"sqlite:///C:/Users/sdanihelova/OneDrive - DXC Production/Desktop/Skolenie PYTHON/PyCharm/DuAPIcloud/objednavky"
+app.config['SQLALCHEMY_DATABASE_URI'] = r"xxxxxxxxxxxxxxxxxxxxx"
 app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
 db.init_app(app)
 
